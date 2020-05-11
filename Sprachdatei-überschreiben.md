@@ -19,3 +19,5 @@ Datei anlegen unter app/Resources/contao/languages/de/default.xlf
 
 
 https://community.contao.org/de/showthread.php?58374-Wo-kann-ich-die-Ausgabe-von-quot-Aktuell-sind-keine-Termine-vorhanden-quot-ver%C3%A4ndern
+
+https://docs.contao.org/dev/getting-started/translations/
