@@ -16,3 +16,6 @@ Quelle: https://gist.github.com/denniserdmann/d1366afb3cb41754aebb95014c92a11b
     </xliff>
 
 Datei anlegen unter app/Resources/contao/languages/de/default.xlf
+
+
+https://community.contao.org/de/showthread.php?58374-Wo-kann-ich-die-Ausgabe-von-quot-Aktuell-sind-keine-Termine-vorhanden-quot-ver%C3%A4ndern
