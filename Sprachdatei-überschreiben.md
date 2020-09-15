@@ -3,6 +3,7 @@
 Quelle: https://gist.github.com/denniserdmann/d1366afb3cb41754aebb95014c92a11b
 
 Datei:
+
     <?xml version="1.0" ?><xliff version="1.1">
       <file datatype="php" original="src/Resources/contao/languages/en/default.php" source-language="en" target-language="de">
         <body>
